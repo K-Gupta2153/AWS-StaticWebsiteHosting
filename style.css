@@ -1,0 +1,84 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-text: #ffffff;
+    --secondary-text: #f0f0f0;
+    --background-start: #4facfe; /* Light Blue */
+    --background-end: #00f2fe; /* Cyan */
+    --button-color: #ffffff;
+    --button-bg: #e74c3c; /* Red/Orange for contrast */
+}
+
+/* --- Centering using Flexbox on the Body --- */
+body {
+    font-family: 'Helvetica Neue', sans-serif;
+    /* Sets the body to take up the full height of the viewport */
+    min-height: 100vh; 
+    
+    /* Flexbox properties for perfect centering */
+    display: flex;
+    justify-content: center; /* Centers horizontally */
+    align-items: center; /* Centers vertically */
+    
+    /* Creating a simple, modern gradient background */
+    background: linear-gradient(to right, var(--background-start), var(--background-end));
+}
+
+/* --- Greeting Container Styling --- */
+.greeting-container {
+    text-align: center;
+    padding: 40px 60px;
+    background-color: rgba(0, 0, 0, 0.3); /* Semi-transparent overlay */
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    /* Animates the container slightly on load */
+    animation: fadeIn 1s ease-out; 
+}
+
+h1 {
+    font-size: 3.5em;
+    color: var(--primary-text);
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.sub-message {
+    font-size: 1.2em;
+    color: var(--secondary-text);
+    margin-bottom: 30px;
+}
+
+/* --- CTA Button Styling --- */
+.cta-button {
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    padding: 12px 30px;
+    border-radius: 5px;
+    background-color: var(--button-bg);
+    color: var(--button-color);
+    transition: background-color 0.3s, transform 0.2s;
+    display: inline-block;
+}
+
+.cta-button:hover {
+    background-color: #c0392b; /* Darker red on hover */
+    transform: translateY(-2px);
+}
+
+/* Simple CSS Animation for the fade effect */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
